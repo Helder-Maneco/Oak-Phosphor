@@ -1,4 +1,4 @@
-# Retro Terminal
+# Oak Phosphor
 
 A warm, retro-terminal theme for [Obsidian](https://obsidian.md): very dark beige and oak-brown surfaces, creamy paper-colored text and amber phosphor accents, like an old CRT monitor.
 
