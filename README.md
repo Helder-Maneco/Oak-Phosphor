@@ -21,13 +21,13 @@ A warm, retro-terminal theme for [Obsidian](https://obsidian.md): very dark beig
 
 1. Open **Settings → Appearance**.
 2. Under **Themes**, click **Manage**.
-3. Search for **Retro Terminal** and click **Install and use**.
+3. Search for **Oak Phosphor** and click **Install and use**.
 
 ### Manual
 
 1. Download `theme.css` and `manifest.json` from the [latest release](../../releases/latest).
 2. Put them in `<your-vault>/.obsidian/themes/Retro Terminal/`.
-3. In **Settings → Appearance**, select **Retro Terminal** as the theme.
+3. In **Settings → Appearance**, select **Oak Phosphor** as the theme.
 
 ## Customization
 
